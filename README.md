@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [UN Data](https://data.un.org/) – Global economic and social indicators.
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API with macroeconomic series from FRED, ECB, IMF, World Bank, Eurostat, OECD and BIS.
 - [Quotelinks Credit Market Data](https://www.quotelinks.com/api/credit-market-data/) – Free JSON API for the NY Fed corporate bond distress index, Treasury HQM corporate yield curve and CFTC credit default swap data.
+- [SMB M&A Multiples](https://github.com/nickcals/multiples) – Open dataset of median EV/EBITDA and EV/Revenue multiples from disclosed M&A deals by industry and size.
 
 ## Computational Economics
 
