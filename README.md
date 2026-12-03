@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [UN Data](https://data.un.org/) – Global economic and social indicators.
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API with macroeconomic series from FRED, ECB, IMF, World Bank, Eurostat, OECD and BIS.
 - [Quotelinks Credit Market Data](https://www.quotelinks.com/api/credit-market-data/) – Free JSON API for the NY Fed corporate bond distress index, Treasury HQM corporate yield curve and CFTC credit default swap data.
+- [AI Training Pay Open Data](https://www.aitrainingpay.com/open-data) – Daily panel of listed hourly pay for AI training and data annotation work, read from 16 platforms' public job boards; CSV and JSON, CC BY 4.0, with a DOI.
 
 ## Computational Economics
 
