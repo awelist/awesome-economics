@@ -87,6 +87,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Federal Reserve Publications](https://www.federalreserve.gov/econres.htm) – Monetary policy research.
 - [CRSP](https://www.crsp.org/) – Financial market datasets.
 - [Fama-French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) – Asset pricing factors.
+- [The Economic Node](https://theeconomicnode.com/) – Open-data research into Bitcoin as an economic system: unit of account, money velocity and coin turnover.
 
 ## Visualization & Analysis Tools
 
