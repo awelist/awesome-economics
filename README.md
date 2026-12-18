@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [UN Data](https://data.un.org/) – Global economic and social indicators.
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API with macroeconomic series from FRED, ECB, IMF, World Bank, Eurostat, OECD and BIS.
 - [Quotelinks Credit Market Data](https://www.quotelinks.com/api/credit-market-data/) – Free JSON API for the NY Fed corporate bond distress index, Treasury HQM corporate yield curve and CFTC credit default swap data.
+- [Japan Green Tea Production & Trade Dataset (1926–2026)](https://github.com/carrabre/japanese-tea-production-data) – Open CSV/JSON dataset and Colab notebook covering 100 years of official MAFF tea production, Kyoto auction price ratios, and Japan Customs powdered tea exports.
 
 ## Computational Economics
 
