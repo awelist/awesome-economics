@@ -93,6 +93,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [pandas](https://pandas.pydata.org/) – Data analysis library used in empirical economics.
 - [ggplot2](https://ggplot2.tidyverse.org/) – Grammar-of-graphics plotting in R.
 - [Plotly](https://plotly.com/) – Interactive economic data visualizations.
+- [Supply Chain Nexus](https://jerfiw.github.io/Supply-Chain-Nexus/) – Explore trade dependencies by country, product and industry.
 - [Tableau](https://www.tableau.com/) – BI tool used for economic dashboards.
 
 ## Learning Resources
