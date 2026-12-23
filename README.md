@@ -57,6 +57,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Stata](https://www.stata.com/) – Statistical software widely used in economics.
 - [EViews](https://www.eviews.com/) – Econometrics and forecasting software.
 - [Gretl](https://gretl.sourceforge.net/) – Open-source econometrics software.
+- [gretl4py](https://github.com/marcingretl/gretl4py) – Python interface to gretl with extensive econometric methods, Matplotlib graphics, and MPI-based parallel computing.
 
 ## Economic Data Sources
 
