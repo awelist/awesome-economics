@@ -66,6 +66,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [UN Data](https://data.un.org/) – Global economic and social indicators.
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API with macroeconomic series from FRED, ECB, IMF, World Bank, Eurostat, OECD and BIS.
 - [Quotelinks Credit Market Data](https://www.quotelinks.com/api/credit-market-data/) – Free JSON API for the NY Fed corporate bond distress index, Treasury HQM corporate yield curve and CFTC credit default swap data.
+- [Observatório de Taxas](https://observatoriodetaxas.tec.br) – Free Brazilian economic indicators and prices from official sources: 49 Banco Central (SGS) time series, bank credit interest rates and weekly ANP fuel prices, published as public JSON data with an OpenAPI specification.
 
 ## Computational Economics
 
