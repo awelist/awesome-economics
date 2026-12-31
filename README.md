@@ -64,6 +64,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API with macroeconomic series from FRED, ECB, IMF, World Bank, Eurostat, OECD and BIS.
 - [Quotelinks Credit Market Data](https://www.quotelinks.com/api/credit-market-data/) – Free JSON API for the NY Fed corporate bond distress index, Treasury HQM corporate yield curve and CFTC credit default swap data.
 - [Equibles Economic Data API](https://equibles.com/economic-data-api) — REST API and MCP server for searching and retrieving selected economic indicators from FRED, the Bank of Canada, Statistics Canada, and the ECB, with historical observations, latest values, and a US and Canadian release calendar.
+- [AI K-Stock Data](https://aikstockdata.com/) – Korean equity-market data covering KOSPI, KOSDAQ, and KONEX closing prices, historical price series, DART disclosures with receipt timestamps, and earnings, published as JSON and CSV datasets with an OpenAPI specification and read-only MCP server.
 
 ## Computational Economics
 
